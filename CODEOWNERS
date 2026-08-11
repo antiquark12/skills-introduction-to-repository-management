@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @antiquark12
+/src/backend/database.py      @antiquark12
+/src/backend/routers/auth.py  @antiquark12
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @antiquark12
